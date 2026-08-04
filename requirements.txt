@@ -1,0 +1,10 @@
+# HMSTH Bad Ending Remover - Dependencies
+# 
+# Core requirements (included with Python 3.8+):
+# - tkinter (GUI)
+# - struct (binary data)
+# - os, sys, shutil (file operations)
+# - datetime (logging)
+#
+# Additional requirements for building the EXE:
+pyinstaller>=5.0
