@@ -18,18 +18,18 @@ if not exist HMSTH_ELF_ISO_Patcher.py (
 )
 
 echo Building EXE with icon...
-pyinstaller --onefile --windowed --icon=icon.ico --add-data "icon.ico;." --name "HMSTH_ELF_ISO_BIN_Patcher" HMSTH_ELF_ISO_Patcher.py
+pyinstaller --onefile --windowed --icon=icon.ico --add-data "icon.ico;." --name "HMSTH-Bad-Ending-Remover" HMSTH_ELF_ISO_Patcher.py
 
 echo.
 echo Cleaning up temporary files...
 if exist build rmdir /s /q build
-if exist "HMSTH_ELF_ISO_BIN_Patcher.spec" del "HMSTH_ELF_ISO_BIN_Patcher.spec"
+if exist "HMSTH-Bad-Ending-Remover.spec" del "HMSTH-Bad-Ending-Remover.spec"
 if exist __pycache__ rmdir /s /q __pycache__
 
 echo.
 echo ============================================
 echo BUILD COMPLETE!
 echo ============================================
-echo Your EXE: dist\HMSTH_ELF_ISO_BIN_Patcher.exe
+echo Your EXE: dist\HMSTH-Bad-Ending-Remover.exe
 echo ============================================
 pause
