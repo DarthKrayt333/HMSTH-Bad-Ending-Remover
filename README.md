@@ -26,6 +26,8 @@ the game. This tool patches the game file directly to:
 
 Now you can farm through Year 2, Year 3, Year 10, Year 100 - as long as you want!
 
+<img width="945" height="847" alt="image01" src="https://github.com/user-attachments/assets/438e2693-5380-4786-a451-47947df28d99" />
+
 ## Features
 
 - ✅ **1-Year Cap Removed** - Play unlimited years!
@@ -40,10 +42,6 @@ Now you can farm through Year 2, Year 3, Year 10, Year 100 - as long as you want
 - ✅ **Verify function** - Confirm patches were applied
 - ✅ **Restore backup** - Undo patches with one click
 - ✅ **Works with any file size** - No size or offset restrictions
-
-## Screenshots
-
-![Main Window](docs/screenshots/main_window.png)
 
 ## Quick Start
 
@@ -139,6 +137,12 @@ correctly patch data that spans sector boundaries.
 - **Game:** Harvest Moon: Save The Homeland (SLUS-20251) USA version
 - **Emulator:** PCSX2 (tested on latest nightly builds)
 - **Real Hardware:** Patched files should work on real PS2 as well
+
+## Related Projects
+
+Interested in more HMSTH modding? Check out my other project:
+
+- **[HMSTHModdingTool](https://github.com/DarthKrayt333/HMSTHModdingTool)** - Complete modding toolkit for HMSTH with HDA archive extraction, 3D model/texture support, text editing, and more!
 
 ## Known Issues
 
