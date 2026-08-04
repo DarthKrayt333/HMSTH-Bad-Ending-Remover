@@ -47,7 +47,7 @@ Now you can farm through Year 2, Year 3, Year 10, Year 100 - as long as you want
 
 ### For Regular Users
 
-1. Download `HMSTH_ELF_ISO_BIN_Patcher.exe` from the [Releases page](../../releases)
+1. Download `HMSTH-Bad-Ending-Remover.exe` from the [Releases page](../../releases)
 2. Run the EXE
 3. Click the button matching your file type:
    - **SLUS_202.51 (ELF)** - blue button for standalone ELF files
@@ -103,7 +103,7 @@ pip install pyinstaller
 
 Build the EXE:
 ```bash
-pyinstaller --onefile --windowed --icon=icon.ico --add-data "icon.ico;." --name "HMSTH_ELF_ISO_BIN_Patcher" HMSTH_ELF_ISO_Patcher.py
+pyinstaller --onefile --windowed --icon=icon.ico --add-data "icon.ico;." --name "HMSTH-Bad-Ending-Remover" HMSTH_ELF_ISO_Patcher.py
 ```
 
 Your EXE will be in the `dist/` folder.
