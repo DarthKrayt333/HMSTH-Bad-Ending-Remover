@@ -14,8 +14,6 @@ associated Winter → Spring season transition crash.
 **Play infinitely across unlimited years. No PNACH file needed. No runtime tools. 
 Patch once, farm forever!**
 
-<img width="945" height="847" alt="image01" src="https://github.com/user-attachments/assets/438e2693-5380-4786-a451-47947df28d99" />
-
 ## What This Does
 
 The original game has a **1-year cap** - players are forced into a "bad ending" 
@@ -27,6 +25,8 @@ the game. This tool patches the game file directly to:
 - ✅ **Fix the Winter → Spring season transition crash**
 
 Now you can farm through Year 2, Year 3, Year 10, Year 100 - as long as you want!
+
+<img width="945" height="847" alt="image01" src="https://github.com/user-attachments/assets/438e2693-5380-4786-a451-47947df28d99" />
 
 ## Features
 
