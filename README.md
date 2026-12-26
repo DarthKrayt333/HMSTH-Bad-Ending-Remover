@@ -26,7 +26,7 @@ the game. This tool patches the game file directly to:
 
 Now you can farm through Year 2, Year 3, Year 10, Year 100 - as long as you want!
 
-<img width="945" height="847" alt="image01" src="https://github.com/user-attachments/assets/438e2693-5380-4786-a451-47947df28d99" />
+<img width="950" height="950" alt="image02" src="https://github.com/user-attachments/assets/b6937225-0a76-4577-b257-4156f257c61b" />
 
 ## Features
 
